@@ -1,5 +1,3 @@
-# **Contador de Acessos**
-
 Uma startup de marketing esta lançando uma campanha para um novo produto. Eles criaram uma pagina de "Em Breve" e precisam de um contador simples que mostre quantas pessoas já se interessaram. Como eles não sabem se terão 10 ou 1 milhão de acessos, eles querem uma solução Serverless (sem servidor), que seja barata e escale automaticamente.
 
 ## **O que será construído**
